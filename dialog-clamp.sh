@@ -3,7 +3,8 @@
 # ==============================================================================
 # dialog-clamp.sh
 # Terminal-aware dimension clamping for dialog(1) TUI boxes in Bash (3.2+) & Zsh
-# @uthor: Pedro Rigolin
+# Copyright (c) 2026 Pedro Rigolin
+# SPDX-License-Identifier: MIT-0 (no attribution required; feel free to remove when copying)
 # ==============================================================================
 #
 # Usage (source or copy-paste into your script):

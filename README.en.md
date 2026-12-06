@@ -199,3 +199,9 @@ Runs pure-shell unit tests across whichever shells are installed (`bash` and/or 
 - **On your machine:** `man dialog` shows the installed version's manual and `dialog --version` prints the version number.
 
 Available options vary between releases (each manpage header lists its release date), so check the manpage for the version you intend to support.
+
+---
+
+## License
+
+This project is released under the **[MIT-0 (MIT No Attribution)](LICENSE)** license — you are free to copy, paste, modify, and use it in any project without keeping the copyright notice or license text.

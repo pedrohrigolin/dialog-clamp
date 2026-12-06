@@ -199,3 +199,9 @@ O `dialog` é mantido por Thomas E. Dickey. As referências oficiais são:
 - **Na sua máquina:** `man dialog` mostra a versão instalada e `dialog --version` informa o número da versão.
 
 As opções disponíveis variam entre versões (o cabeçalho de cada manpage informa a data), então confira a manpage da versão que você pretende suportar.
+
+---
+
+## Licença
+
+Este projeto é distribuído sob a licença **[MIT-0 (MIT No Attribution)](LICENSE)** — você pode copiar, colar, modificar e usar em qualquer projeto sem precisar manter o aviso de copyright ou o texto da licença.
